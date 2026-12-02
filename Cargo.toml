@@ -1,0 +1,17 @@
+[package]
+categories = ["text-processing", "web-programming"]
+description = "Convert documents to GitHub-Flavored Markdown from Laravel Rust"
+edition = "2024"
+include = ["/docs", "/src", "Cargo.toml", "LICENSE.md", "README.md"]
+keywords = ["converter", "docx", "laravel", "markdown", "pdf"]
+license = "MIT"
+name = "laravel-anydoc"
+readme = "README.md"
+repository = "https://github.com/hosmelq/laravel-anydoc-rust"
+rust-version = "1.99"
+version = "0.1.0"
+
+[dependencies]
+anydoc = "0.2"
+laravel-rust = { default-features = false, version = "0.1" }
+thiserror = "2"
