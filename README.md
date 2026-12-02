@@ -59,6 +59,10 @@ pub async fn show(anydoc: Inject<Anydoc>) -> laravel::Result<String> {
 - [Configuration](docs/configuration.md)
 - [Converting documents](docs/converting.md)
 
+## Versioning
+
+Releases stay at 0.x while Laravel Rust is in beta. Until the framework reaches 1.0, its minor releases may break its API and its patch releases never do, so each Laravel Rust minor gets a new minor of this package.
+
 ## License
 
 MIT. See [LICENSE.md](LICENSE.md).
