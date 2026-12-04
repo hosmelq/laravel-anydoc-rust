@@ -6,6 +6,9 @@ on:
 
 permissions: {}
 
+env:
+  MISE_VERSION: '2026.12.2'
+
 jobs:
   verify:
     name: Verify release
@@ -25,6 +28,7 @@ jobs:
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           cache: false
+          version: ${{ env.MISE_VERSION }}
 
       - name: Verify release tag
         env:
@@ -70,6 +74,7 @@ jobs:
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           cache: false
+          version: ${{ env.MISE_VERSION }}
 
       - name: Authenticate with crates.io
         id: auth

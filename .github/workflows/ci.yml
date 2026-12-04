@@ -13,6 +13,9 @@ concurrency:
 permissions:
   contents: read
 
+env:
+  MISE_VERSION: '2026.12.2'
+
 jobs:
   msrv:
     name: Rust 1.99
@@ -27,6 +30,8 @@ jobs:
 
       - name: Set up tools
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        with:
+          version: ${{ env.MISE_VERSION }}
 
       - name: Build on Rust 1.99
         run: mise run msrv
@@ -44,6 +49,8 @@ jobs:
 
       - name: Set up tools
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        with:
+          version: ${{ env.MISE_VERSION }}
 
       - name: Check formatting
         run: cargo fmt --check
